@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+    integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+    <title>FAQ Of AI</title>
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+
+    <style>
+
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+marquee{
+    padding-top: 1em;
+}
+
+.wrapper {
+  max-width: 75%;
+  margin: auto;
+}
+
+.wrapper > p,
+.wrapper > h1 {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.wrapper > h1 {
+  letter-spacing: 3px;
+}
+
+.accordion {
+  background-color: white;
+  color: rgba(15, 15, 15, 0.8);
+  cursor: pointer;
+  font-size: 1.2rem;
+  width: 100%;
+  padding: 1rem 2rem;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+.accordion i {
+    font-size: 15px;
+}
+
+.active,
+.accordion:hover {
+  background-color: #f1f7f5;
+}
+.pannel {
+  padding: 0 2rem 2.5rem 2rem;
+  background-color: rgb(205, 177, 201);
+  overflow: hidden;
+  background-color: #e2dfeb;
+  display: none;
+}
+.pannel p {
+  color: rgba(14, 14, 15, 0.7);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.faq {
+    border: 1px solid rgb(101 108 176 / 14%);
+  margin: 8px 10em;
+}
+.faq.active {
+  border: none;
+}
+
+ ul li{
+    list-style: disc;
+}
+.btn_back{
+  font-size: 14px;
+    background-color: green;
+    /* margin-right: 45rem; */
+    /* position: relative; */
+    /* margin-bottom: -36rem; */
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    /* boredr-redious: 45px; */
+    border: none;
+    border-bottom-left-radius: 22px;
+    border-top-right-radius: 22px;
+    margin-left: 34rem;
+    margin-top: 5rem;
+}
+
+.btn_back a{
+  color: white;
+  text-decoration: none;
+}
+    </style>
+</head>
+<body>
+    
+        <div class="wrapper">
+           
+            <h1>Frequently Asked Questions</h1>
+      
+            <div class="faq">
+              <button class="accordion">
+                What's Dora?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="pannel">
+                <p>
+                  Dora gives you direct access to Google AI.
+                  <br>
+                  <b>How Dora works</b>
+                  <br>
+                  When you enter a prompt into Dora, it replies with a response using the information that it already knows or fetches from other sources, such as other Google services
+                  <br>
+                  <br>
+                  The technical answer :
+                  <br>
+                  <p>Dora gives you access to large language models</p>
+                 <ul>
+                 <li>The language models learn by 'reading' trillions of words that help them pick up on patterns that make up language. This allows them to pick up on and reply to your questions using common language patterns</li>
+                 <li>They are always learning, which means that they also learn from your prompts, responses and feedback</li>
+                 <li>Dora will make mistakes and might even say something offensive</li>
+                </ul>
+<br>
+                <b>Ways to use Dora</b>
+                <br>
+                Here are some prompt examples that you can try out:
+                <br>
+                <ul >
+                  <li> 'Explain projectile motion using everyday examples'</li>
+                  <li>'Which came first: the chicken or the egg?'</li>
+                  <li> 'Help me brainstorm a title for my short story'</li>
+                </ul>
+                </p>
+              </div>
+            </div>
+      
+            <div class="faq">
+              <button class="accordion">
+                What is generative AI?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="pannel">
+                <p>
+                  Generative AI is a type of machine learning model. Generative AI is not a human being. It can't think for itself or feel emotions. It's just great at finding patterns.
+                 <br>
+                  In the past, AI was used to understand and recommend information. Now, generative AI can also help us create new content, like images, music and code.
+                  <br>
+                  How machine learning models are trained
+                  <br>
+                  Machine learning models, including generative AI, learn through a process of observation and pattern matching known as training. For a model to understand what trainers are, it's trained on millions of photos of trainers. Over time, it recognises that trainers are objects that humans wear on their feet with laces, soles and a logo.
+                </p>
+              </div>
+            </div>
+      
+            <div class="faq">
+              <button class="accordion">
+                What's a hallucination?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="pannel">
+                <p>
+                  You might have heard that AI technology like Dora can sometimes hallucinate. That’s a strange term, but it basically just means that Dora sometimes gets things wrong or says things that aren’t true. These hallucinations can sound real, and Dora might even say them confidently.
+                </p>
+              </div>
+            </div>
+      
+            <div class="faq">
+              <button class="accordion">
+                Who can use Dora?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="pannel">
+                <p>
+                  You need a personal Google Account that you manage on your own. 
+                </p>
+              </div>
+            </div>
+      
+            <button class="btn_back"><a href="ai.html">Goto-Back</a></button>
+         
+
+          <script>
+            var acc = document.getElementsByClassName("accordion");
+          var i;
+
+         for (i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function () {
+         this.classList.toggle("active");
+         this.parentElement.classList.toggle("active");
+
+         var pannel = this.nextElementSibling;
+
+         if (pannel.style.display === "block") {
+          pannel.style.display = "none";
+        } else {
+         pannel.style.display = "block";
+         }
+       });
+        }
+          </script>
+          <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+          <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

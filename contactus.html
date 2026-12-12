@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Contact Us</title>
+        <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"/>
+
+    <!-- Fontawesome CDN Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+        
+     <style>
+        /* === Google Font Import - Poppins === */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: 'Poppins', sans-serif; */
+  font-family: cursive;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background: #8c52ff; */
+  background-image: url(https://i.gifer.com/7MpT.gif);
+  /* background: linear-gradient(to right, #0a0a0a 10%, #7c7c7e 50%); */
+}
+
+.section_div{
+  position: relative;  
+  height: 450px;
+  width: 50em;
+  display: flex;
+  align-items: center;
+}
+
+.swiper{
+    width: 385px;
+    margin-left: 13rem;
+     /* background: linear-gradient(to right,rgb(21, 145, 207),rgb(201, 41, 116)); */
+}
+
+.card{
+  position: relative;
+  border-radius: 20px;
+  height: 400px;
+  margin: 20px 0;
+  border: 2px solid black;
+ 
+  /* border-color:  linear-gradient(to right,rgb(21, 145, 207),rgb(201, 41, 116)); */
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card::before{
+  content: "";
+  position: absolute;
+  height: 40%;
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+}
+
+.card .card-content{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  position: relative;
+}
+
+.section_div .card .image{
+  height: 140px;
+  width: 140px;
+  border-radius: 20%;
+  padding: 3px;
+  background: linear-gradient(to right,rgb(21, 145, 207),rgb(201, 41, 116));
+  margin-top: 30px;
+}
+
+.section_div .card .image img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 20%;
+  border: 3px solid #fff;
+}
+
+.card .media-icons{
+  position: absolute;
+  top: 12px;
+  /* right: 1; */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.card .media-icons i{
+  color: #040008;
+  opacity: 0.8;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.card .media-icons i:hover{
+  opacity: 1;
+}
+
+.card .name-profession{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  color: black;
+} 
+
+.name-profession .name{
+  font-size: 25px;
+  font-weight: 600;
+  /* text-shadow: 10px #040008 ; */
+}
+
+.name-profession .profession{
+  font-size:20px;
+  padding: 21px;
+}
+
+.swiper-button-next, .swiper-button-prev{
+    color: black;
+}
+
+.swiper-pagination-bullet-active{
+    background-color: black;
+}
+
+.back_btn_section {
+    margin-top: 35rem;
+    position: fixed;
+}
+
+.btn_back{
+  font-size: 14px;
+    background-color: green;
+    /* margin-right: 45rem; */
+    /* position: relative; */
+    /* margin-bottom: -36rem; */
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    /* boredr-redious: 45px; */
+    border: none;
+    border-bottom-left-radius: 22px;
+    border-top-right-radius: 22px;
+}
+
+.btn_back a{
+  color: white;
+  text-decoration: none;
+}
+     </style>
+</head>
+
+
+<body>
+  <div class="section_div">
+
+  <div>
+    
+    <div class="swiper mySwiper container">
+      <div class="swiper-wrapper content">
+       
+        <div class="swiper-slide card">
+          <div class="card-content">
+            <div class="image">
+              <img src="bhagyshree.jpg" alt="">
+            </div>
+
+            <div class="media-icons">
+              <i class="fab fa-facebook"></i>
+              <i class="fab fa-twitter"></i>
+              <i class="fab fa-github"></i>
+            </div>
+
+            <div class="name-profession">
+              <span class="name">Bhagyashree</span>
+              <span class="profession">Student</span>
+            </div>
+            <div class="gmail">bhagyashreegavandi11@gmail.com</div>
+          </div>
+        </div>
+
+        <div class="swiper-slide card">
+          <div class="card-content">
+            <div class="image">
+              <img src="prajakta.jpg" alt="">
+            </div>
+
+            <div class="media-icons">
+              <i class="fab fa-facebook"></i>
+              <i class="fab fa-twitter"></i>
+              <i class="fab fa-github"></i>
+            </div>
+
+            <div class="name-profession">
+              <span class="name">Prajakta</span>
+              <span class="profession">Student</span>
+            </div>
+            <div class="gmail">p1572004@gmail.com</div>
+           
+          </div>
+        </div>
+
+        <div class="swiper-slide card">
+          <div class="card-content">
+            <div class="image">
+              <img src="swaliya.jpg" alt="">
+            </div>
+
+            <div class="media-icons">
+              <i class="fab fa-facebook"></i>
+              <i class="fab fa-twitter"></i>
+              <i class="fab fa-github"></i>
+            </div>
+
+            <div class="name-profession">
+              <span class="name">Swaliya</span>
+              <span class="profession">Student</span>
+            
+            <div class="gmail">gajabarwadiswaliya@gmail.com</div>
+        </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide card">
+          <div class="card-content">
+            <div class="image">
+              <img src="saniya.jpg" alt="">
+            </div>
+
+            <div class="media-icons">
+              <i class="fab fa-facebook"></i>
+              <i class="fab fa-twitter"></i>
+              <i class="fab fa-github"></i>
+            </div>
+
+            <div class="name-profession">
+              <span class="name">Saniya</span>
+              <span class="profession">Student</span>
+            </div>
+            <div class="gmail">jangisaniya@gmail.com</div>
+            
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+  </div>
+</div>
+
+
+  <!-- Swiper JS -->
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+  <!-- <script src="./script.js"></script> -->
+   <script>
+    var swiper = new Swiper(".mySwiper", {
+  slidesPerView: 1,
+  spaceBetween: 10,
+  slidesPerGroup: 1,
+  loop: true,
+  loopFillGroupWithBlank: true,
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true,
+  },
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
+});
+   </script>
+
+<div class="back_btn_section">
+  <button class="btn_back"><a href="ai.html">Goto-Back</a></button>
+</div>
+
+</body>
+</html>
